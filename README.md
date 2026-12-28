@@ -222,6 +222,13 @@ Fresh clones can use the committed schema-validation library dist artifact direc
   - Use when: text is bloated and needs sharper wording.
   - Do not use when: the real issue is missing structure or unclear task intent.
 
+### Learning
+
+- [`skills/socratic-tutor`](skills/socratic-tutor/SKILL.md)
+  - What it is: [Jane Street’s Socratic tutor](https://github.com/janestreet/agent_skills/tree/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor) for guided practice, spaced review, and assessment.
+  - Use when: you want to learn a topic through questions, quizzes, or drills.
+  - Do not use when: you want a one-off explanation or a direct answer.
+
 ### Marketing and go-to-market
 
 - `roles/marketing`
